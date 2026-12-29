@@ -44,3 +44,7 @@ Then reference the plugin in `~/.config/opencode/opencode.jsonc`:
 - The plugin requires `@opencode/plugin` (installed via `npm install`) and a local `git`.
 - Dry runs use a temporary copy of the git index, so staging and committing are simulated without changing the repository.
 - Permission approvals use the `shell` action with proposed saved patterns `git add *` and `git commit *`.
+
+## License
+
+[MIT](./LICENSE)
